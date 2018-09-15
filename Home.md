@@ -14,3 +14,10 @@ Online reputation systems constitute an important component of many electronic c
 ## Simulation-Based Inference Using ABC:
 
 ![ABC_pipeline](http://web.mit.edu/rahimian/www/reputation_systems/ABC_pipeline.png)
+
+
+## Estimator Performance using ABC Samples:
+
+![Apple_posterior_samples](http://web.mit.edu/rahimian/www/reputation_systems/Apple_posterior_samples.png)
+
+![Apple_posterior_samples](http://web.mit.edu/rahimian/www/reputation_systems/ABC_apple.png)
