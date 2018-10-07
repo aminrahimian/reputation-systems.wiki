@@ -16,7 +16,7 @@ Online reputation systems constitute an important component of many electronic c
 ![ABC_pipeline](http://web.mit.edu/rahimian/www/reputation_systems/ABC_pipeline.png)
 
 
-## Estimator Performance using ABC Samples:
+## Estimator Performance using ABC Posterior Samples:
 
 ![Apple_posterior_samples](http://web.mit.edu/rahimian/www/reputation_systems/Apple_posterior_samples.png)
 
